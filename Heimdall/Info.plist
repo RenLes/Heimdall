@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Heimdall</string>
+	<key>CFBundleDisplayName</key>
+	<string>Heimdall</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSUserNotificationAlertStyle</key>
+	<string>alert</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Heimdall watches your Desktop to learn usage patterns and keep it tidy.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Heimdall watches your Documents to learn which files you use most.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Heimdall watches your Downloads to help archive old files.</string>
+</dict>
+</plist>

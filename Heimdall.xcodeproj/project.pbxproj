@@ -1,0 +1,408 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* HeimdallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001 /* HeimdallApp.swift */; };
+		A10002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002 /* AppDelegate.swift */; };
+		A10003 /* UsageRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003 /* UsageRecord.swift */; };
+		A10004 /* FileCluster.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004 /* FileCluster.swift */; };
+		A10005 /* LearningStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005 /* LearningStore.swift */; };
+		A10006 /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006 /* UserPreferences.swift */; };
+		A10007 /* IdleTimeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007 /* IdleTimeMonitor.swift */; };
+		A10008 /* UsageTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008 /* UsageTracker.swift */; };
+		A10009 /* ArchiveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009 /* ArchiveService.swift */; };
+		A10010 /* PredictivePullService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* PredictivePullService.swift */; };
+		A10011 /* LearningEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* LearningEngine.swift */; };
+		A10012 /* SmartGroupingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012 /* SmartGroupingEngine.swift */; };
+		A10013 /* AetherSyncBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* AetherSyncBridge.swift */; };
+		A10014 /* ConversationalNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014 /* ConversationalNotifier.swift */; };
+		A10015 /* CloudSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015 /* CloudSyncManager.swift */; };
+		A10016 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016 /* MenuBarView.swift */; };
+		A10017 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017 /* SettingsView.swift */; };
+		A10018 /* HeimdallIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018 /* HeimdallIntents.swift */; };
+		A10019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10019 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001 /* HeimdallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeimdallApp.swift; sourceTree = "<group>"; };
+		B10002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B10003 /* UsageRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageRecord.swift; sourceTree = "<group>"; };
+		B10004 /* FileCluster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileCluster.swift; sourceTree = "<group>"; };
+		B10005 /* LearningStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningStore.swift; sourceTree = "<group>"; };
+		B10006 /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
+		B10007 /* IdleTimeMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdleTimeMonitor.swift; sourceTree = "<group>"; };
+		B10008 /* UsageTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageTracker.swift; sourceTree = "<group>"; };
+		B10009 /* ArchiveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveService.swift; sourceTree = "<group>"; };
+		B10010 /* PredictivePullService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictivePullService.swift; sourceTree = "<group>"; };
+		B10011 /* LearningEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningEngine.swift; sourceTree = "<group>"; };
+		B10012 /* SmartGroupingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartGroupingEngine.swift; sourceTree = "<group>"; };
+		B10013 /* AetherSyncBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AetherSyncBridge.swift; sourceTree = "<group>"; };
+		B10014 /* ConversationalNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationalNotifier.swift; sourceTree = "<group>"; };
+		B10015 /* CloudSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncManager.swift; sourceTree = "<group>"; };
+		B10016 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		B10017 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10018 /* HeimdallIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeimdallIntents.swift; sourceTree = "<group>"; };
+		B10019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10020 /* Heimdall.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Heimdall.entitlements; sourceTree = "<group>"; };
+		B10021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10099 /* Heimdall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Heimdall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000 = {
+			isa = PBXGroup;
+			children = (
+				G10001 /* Heimdall */,
+				G10099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10001 /* Heimdall */ = {
+			isa = PBXGroup;
+			children = (
+				G10002 /* App */,
+				G10003 /* Models */,
+				G10004 /* Services */,
+				G10005 /* Intelligence */,
+				G10006 /* Integration */,
+				G10007 /* Notifications */,
+				G10008 /* Sync */,
+				G10009 /* Views */,
+				G10010 /* Intents */,
+				B10019 /* Assets.xcassets */,
+				B10020 /* Heimdall.entitlements */,
+				B10021 /* Info.plist */,
+			);
+			path = Heimdall;
+			sourceTree = "<group>";
+		};
+		G10002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* HeimdallApp.swift */,
+				B10002 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* UsageRecord.swift */,
+				B10004 /* FileCluster.swift */,
+				B10005 /* LearningStore.swift */,
+				B10006 /* UserPreferences.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10007 /* IdleTimeMonitor.swift */,
+				B10008 /* UsageTracker.swift */,
+				B10009 /* ArchiveService.swift */,
+				B10010 /* PredictivePullService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10005 /* Intelligence */ = {
+			isa = PBXGroup;
+			children = (
+				B10011 /* LearningEngine.swift */,
+				B10012 /* SmartGroupingEngine.swift */,
+			);
+			path = Intelligence;
+			sourceTree = "<group>";
+		};
+		G10006 /* Integration */ = {
+			isa = PBXGroup;
+			children = (
+				B10013 /* AetherSyncBridge.swift */,
+			);
+			path = Integration;
+			sourceTree = "<group>";
+		};
+		G10007 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				B10014 /* ConversationalNotifier.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		G10008 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				B10015 /* CloudSyncManager.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		G10009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B10016 /* MenuBarView.swift */,
+				B10017 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10010 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				B10018 /* HeimdallIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		G10099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10099 /* Heimdall.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10001 /* Heimdall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10003 /* Build configuration list for PBXNativeTarget "Heimdall" */;
+			buildPhases = (
+				S10001 /* Sources */,
+				F10001 /* Frameworks */,
+				R10001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Heimdall;
+			productName = Heimdall;
+			productReference = B10099 /* Heimdall.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T10001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C10001 /* Build configuration list for PBXProject "Heimdall" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000;
+			productRefGroup = G10099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10001 /* Heimdall */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* HeimdallApp.swift in Sources */,
+				A10002 /* AppDelegate.swift in Sources */,
+				A10003 /* UsageRecord.swift in Sources */,
+				A10004 /* FileCluster.swift in Sources */,
+				A10005 /* LearningStore.swift in Sources */,
+				A10006 /* UserPreferences.swift in Sources */,
+				A10007 /* IdleTimeMonitor.swift in Sources */,
+				A10008 /* UsageTracker.swift in Sources */,
+				A10009 /* ArchiveService.swift in Sources */,
+				A10010 /* PredictivePullService.swift in Sources */,
+				A10011 /* LearningEngine.swift in Sources */,
+				A10012 /* SmartGroupingEngine.swift in Sources */,
+				A10013 /* AetherSyncBridge.swift in Sources */,
+				A10014 /* ConversationalNotifier.swift in Sources */,
+				A10015 /* CloudSyncManager.swift in Sources */,
+				A10016 /* MenuBarView.swift in Sources */,
+				A10017 /* SettingsView.swift in Sources */,
+				A10018 /* HeimdallIntents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C10010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C10011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C10020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Heimdall/Heimdall.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YQ6RX5ND4Y;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Heimdall/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Heimdall. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heimdall.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C10021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Heimdall/Heimdall.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YQ6RX5ND4Y;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Heimdall/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Heimdall. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heimdall.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10001 /* Build configuration list for PBXProject "Heimdall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10010 /* Debug */,
+				C10011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C10003 /* Build configuration list for PBXNativeTarget "Heimdall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10020 /* Debug */,
+				C10021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P10001 /* Project object */;
+}

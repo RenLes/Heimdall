@@ -1,0 +1,59 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+*.profraw
+*.profdata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Swift Package Manager
+.build/
+Package.resolved
+.swiftpm/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+GoogleService-Info.plist
+
+# Research loop runtime artefacts
+heimdall_orchestrator/research.log
+heimdall_orchestrator/results/
+*.log
+
+# IDE / editor noise
+.vscode/
+.idea/
+*.iml
+
+# Monetisation / paid-app code (kept private — see README "Status" section)
+Heimdall/Store/
+Heimdall/Views/PaywallView.swift
